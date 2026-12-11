@@ -194,7 +194,7 @@ print("Model saved successfully!")
 
 # 14. CHECK SAVED MODEL
 
-!ls -lh FruitClassifierV1.keras
+
 
 
 # 15. LOAD SAVED MODEL
